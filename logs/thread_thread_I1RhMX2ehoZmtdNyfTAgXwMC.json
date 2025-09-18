@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2025-05-28T16:32:33.231Z",
+    "role": "user",
+    "content": "give me dr karim barsim email"
+  },
+  {
+    "timestamp": "2025-05-28T16:32:41.448Z",
+    "role": "assistant",
+    "content": "The email address for Dr. Karim Barsim is k.barsim@upm.edu.sa【4:1†source】."
+  },
+  {
+    "timestamp": "2025-05-28T16:32:58.710Z",
+    "role": "user",
+    "content": "where did you get this info from ?"
+  },
+  {
+    "timestamp": "2025-05-28T16:33:07.631Z",
+    "role": "assistant",
+    "content": "The information regarding Dr. Karim Barsim's email address was obtained from a document titled \"QA collected by Aisha and FAQ by Academic Advising Unit,\" specifically where it lists various faculty and staff emails【8:1†source】."
+  }
+]

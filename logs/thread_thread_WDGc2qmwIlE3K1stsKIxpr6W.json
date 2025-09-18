@@ -1,0 +1,72 @@
+[
+  {
+    "timestamp": "2025-05-21T08:17:18.263Z",
+    "role": "user",
+    "content": "when can i enroll to coop training ?"
+  },
+  {
+    "timestamp": "2025-05-21T08:17:30.098Z",
+    "role": "assistant",
+    "content": "You can enroll in the cooperative training program by applying through the university's designated system. The application process involves submitting necessary personal and academic information, which will then be approved by your academic advisor and department head. Upon approval, a formal training letter will be sent to you via email.\n\nMoreover, a list of students who have had their training applications approved will be shared with the Admissions and Registration Department before the start of the summer enrollment period, and the cooperative training course will be added to the approved students’ schedules automatically【4:4†source】."
+  },
+  {
+    "timestamp": "2025-05-21T08:18:43.839Z",
+    "role": "user",
+    "content": "give me the email of ms reem aljehani?"
+  },
+  {
+    "timestamp": "2025-05-21T08:18:52.521Z",
+    "role": "assistant",
+    "content": "The email address for Ms. Reem Aljehani is: **R.Aljuhani@upm.edu.sa**【10:0†source】."
+  },
+  {
+    "timestamp": "2025-05-21T08:19:13.080Z",
+    "role": "user",
+    "content": "من هم اعضاء التدريس في قسم الذكاء الاصطناعي"
+  },
+  {
+    "timestamp": "2025-05-21T08:19:21.178Z",
+    "role": "assistant",
+    "content": "أعضاء هيئة التدريس في قسم الذكاء الاصطناعي هم:\n\n1. **د. أحمد الحايك** - رئيس القسم\n2. **أ. مروى الرحيلي** - عضو هيئة تدريس\n3. **أ. مونى القرني** - عضو هيئة تدريس\n4. **د. رامي جمعة** - عضو هيئة تدريس\n5. **د. سمية تشافر** - عضو هيئة تدريس\n6. **د. عثمان سوفان** - عضو هيئة تدريس【14:3†source】."
+  },
+  {
+    "timestamp": "2025-05-21T08:21:21.794Z",
+    "role": "user",
+    "content": "who are the faculty member of AI department"
+  },
+  {
+    "timestamp": "2025-05-21T08:21:30.256Z",
+    "role": "assistant",
+    "content": "The faculty members of the Artificial Intelligence department are:\n\n1. **Dr. Ahmed Al-Haik** - Head of the Department\n2. **Ms. Marwa Al-Ruhaili** - Faculty Member\n3. **Ms. Muna Al-Qarni** - Faculty Member\n4. **Dr. Rami Jumaa** - Faculty Member\n5. **Dr. Samia Tshafor** - Faculty Member\n6. **Dr. Othman Soufan** - Faculty Member【18:1†source】."
+  },
+  {
+    "timestamp": "2025-05-21T08:33:39.085Z",
+    "role": "user",
+    "content": "is there any mention about dr karim?"
+  },
+  {
+    "timestamp": "2025-05-21T08:33:47.062Z",
+    "role": "assistant",
+    "content": "There is no mention of Dr. Karim in the documents provided. If you need more specific information, I can search the official University of Prince Mugrin website for details about Dr. Karim. Would you like me to do that?"
+  },
+  {
+    "timestamp": "2025-05-21T08:34:17.867Z",
+    "role": "user",
+    "content": "yes"
+  },
+  {
+    "timestamp": "2025-05-21T08:34:28.747Z",
+    "role": "assistant",
+    "content": "Dr. Karim Said is a faculty member in the Department of Artificial Intelligence at the University of Prince Mugrin【26:0†source】."
+  },
+  {
+    "timestamp": "2025-05-21T08:35:23.247Z",
+    "role": "user",
+    "content": "how about ms Aisha"
+  },
+  {
+    "timestamp": "2025-05-21T08:35:38.704Z",
+    "role": "assistant",
+    "content": "Ms. Aisha Hassan is a Teaching Assistant in the Department of Artificial Intelligence at the University of Prince Mugrin【33:0†source】."
+  }
+]

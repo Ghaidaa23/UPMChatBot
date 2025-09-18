@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2025-05-11T10:14:33.119Z",
+    "role": "user",
+    "content": "ماهو مركز د. حسين للبحث العلمي"
+  },
+  {
+    "timestamp": "2025-05-11T10:14:44.959Z",
+    "role": "assistant",
+    "content": "مركز الدكتور حسين السيد للبحث العلمي (HRC) تم إنشاؤه لإنشاء بيئة بحثية صحية تعمل على تسهيل وإجراء البحوث والدراسات متعددة التخصصات، بالإضافة إلى دعم العملية البحثية. يهدف المركز إلى تعزيز الابتكار والبحث العلمي داخل الجامعة وخارجها. يمكنك معرفة المزيد من خلال زيارة [الموقع الرسمي للجامعة](https://www.upm.edu.sa/ar/dr.-hussein-elsayyed-center-for-scientific-research-hrc-)"
+  },
+  {
+    "timestamp": "2025-05-11T10:15:28.384Z",
+    "role": "user",
+    "content": "كيف اتواصل مع قسم البحث العلمي والدراسات العليا:"
+  },
+  {
+    "timestamp": "2025-05-11T10:15:39.606Z",
+    "role": "assistant",
+    "content": "يمكنك التواصل مع قسم البحث العلمي والدراسات العليا عبر البريد الإلكتروني التالي: srgs@upm.edu.sa، أو يمكنك الاتصال بالهاتف على الرقم 014 8318484، والتحويلة هي 1120."
+  },
+  {
+    "timestamp": "2025-05-11T11:24:23.665Z",
+    "role": "user",
+    "content": "what is Dr. Hussein ElSayyed Center for Scientific Research (HRC)"
+  },
+  {
+    "timestamp": "2025-05-11T11:24:35.140Z",
+    "role": "assistant",
+    "content": "Dr. Hussein ElSayyed Center for Scientific Research (HRC) is established to create a healthy research environment that facilitates and conducts interdisciplinary research and studies. It also aims to support and enhance the research process within and outside the university, promoting innovation and scientific inquiry【4:0†source】."
+  }
+]
